@@ -6,25 +6,34 @@ title-block-banner: false
 
 ## Preprints
 
-**BEAVER: An Efficient Deterministic LLM Verifier**
+**Scaling Deterministic LLM Verification to Prompt Spaces**
 
-**Nalin Wadhwa**\*, Tarun Suresh\*, Debangshu Banerjee, Gagandeep Singh
-[[arXiv](https://arxiv.org/abs/2512.05439)] [[GitHub](https://github.com/uiuc-focal-lab/Beaver)]
+**Nalin Wadhwa**, Brian Kim, David Shu Cheng, Isha Chaudhary, Avaljot Singh, Gagandeep Singh
+*Under review*
+[[Preprint](files/custom/Otter_preprint.pdf)]
 
 ---
 
 **Code Researcher: Deep Research Agent for Large Systems Code and Commit History**
 
-Ramneet Singh, Sathvik Joel, Abhav Mehrotra, **Nalin Wadhwa**, Ramakrishna B Bairi, Aditya Kanade, Nagarajan Natarajan
+Ramneet Singh\*, Sathvik Joel\*, Abhav Mehrotra, **Nalin Wadhwa**, Ramakrishna B Bairi, Aditya Kanade, Nagarajan Natarajan
 [[Project page](https://www.microsoft.com/en-us/research/publication/code-researcher-deep-research-agent-for-large-systems-code-and-commit-history/)] [[arXiv](https://arxiv.org/abs/2506.11060)]
 
 ---
 
-## Conference Papers
+## Conference and Workshop Papers
+
+**BEAVER: An Efficient Deterministic LLM Verifier**
+
+**Nalin Wadhwa**\*, Tarun Suresh\*, Debangshu Banerjee, Gagandeep Singh
+*Oral, VerifAI Workshop at ICLR 2026*
+[[Project page](https://beaverframework.pages.dev/)] [[arXiv](https://arxiv.org/abs/2512.05439)] [[GitHub](https://github.com/uiuc-focal-lab/Beaver)]
+
+---
 
 **MASAI: Modular Architecture for Software-engineering AI Agents**
 
-**Nalin Wadhwa**\*, Atharv Sonwane\*, Daman Arora\*, Abhav Mehrotra, Saiteja Utpala, Ramakrishna B Bairi, Aditya Kanade, Nagarajan Natarajan
+**Nalin Wadhwa**\*, Daman Arora\*, Atharv Sonwane\*, Abhav Mehrotra, Saiteja Utpala, Ramakrishna B Bairi, Aditya Kanade, Nagarajan Natarajan
 *NeurIPS 2024 Workshop on Open-World Agents*
 [[Project page](https://masai-dev-agent.github.io/)] [[OpenReview](https://openreview.net/forum?id=NSINt8lLYB)] [[arXiv](https://arxiv.org/abs/2406.11638)]
 
@@ -34,7 +43,7 @@ Ramneet Singh, Sathvik Joel, Abhav Mehrotra, **Nalin Wadhwa**, Ramakrishna B Bai
 
 **Nalin Wadhwa**, Jui Pradhan, Atharv Sonwane, Surya Prakash Sahu, Nagarajan Natarajan, Aditya Kanade, Suresh Parthasarathy, Sriram Rajamani
 *Proceedings of the ACM on Software Engineering, FSE 2024*
-[[Project page](https://aka.ms/COREMSRI)] [[ACM](https://dl.acm.org/doi/abs/10.1145/3643762)] [[arXiv](https://arxiv.org/abs/2411.18613)]
+[[Project page](https://aka.ms/COREMSRI)] [[ACM](https://dl.acm.org/doi/abs/10.1145/3643762)] [[arXiv](https://arxiv.org/abs/2309.12938)]
 
 ---
 
