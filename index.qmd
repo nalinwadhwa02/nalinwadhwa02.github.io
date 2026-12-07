@@ -34,7 +34,7 @@ Hi, I'm Nalin.
 I'm a PhD student in Computer Science at the University of Illinois Urbana-Champaign.
 
 
-My research focuses on building robust, verifiable and trustworthy AI systems. I am studying large language models through the lens of formal methods, and I believe we should use formal tools and symbolic techniques to understand and provide guarantees on model behavior. I am currently working towards deterministic verification and robustness of large language models. I have also worked on Machine Learning for Software Engineering (ML4SE) &mdash; including automated program repair, code generation, and LLM-based coding agents for complex software development tasks. Broadly, I'm excited about bridging formal methods, machine learning, and software engineering to create AI systems that are both powerful and trustworthy.
+My research focuses on building robust, verifiable and trustworthy AI systems. I am studying large language models through the lens of formal methods, and I believe we should use formal tools and symbolic techniques to understand and provide guarantees on model behavior. I am currently working on making deterministic verification of large language models tractable, with dreams of verifiable superintelligence. I have also worked on Machine Learning for Software Engineering (ML4SE) &mdash; including automated program repair, code generation, and LLM-based coding agents for complex software development tasks. Broadly, I'm excited about bridging formal methods, machine learning, and software engineering to create AI systems that are both powerful and trustworthy.
 
 ### Education and Experience
 
@@ -50,7 +50,7 @@ My research focuses on building robust, verifiable and trustworthy AI systems. I
 
 A full list lives on the [Publications](publications.qmd) page.
 
-**Scaling Deterministic LLM Verification to Prompt Spaces**<br>
+**Incremental Verification of LLM Distributions**<br>
 **Nalin Wadhwa**, Brian Kim, David Shu Cheng, Isha Chaudhary, Avaljot Singh, Gagandeep Singh<br>
 *Under review*<br>
 [[Preprint](files/custom/Otter_preprint.pdf)]
@@ -79,7 +79,7 @@ Ramneet Singh\*, Sathvik Joel\*, Abhav Mehrotra, **Nalin Wadhwa**, Ramakrishna B
 
 ### Talks
 
-**Formal Guarantees for Frontier AI Systems** &mdash; NeurIPS 2026 Tutorial, Sydney (co-presented with Gagandeep Singh and Isha Chaudhary) &mdash; Dec. 2026
+**Formal Guarantees for Frontier AI Systems** &mdash; NeurIPS 2026 Tutorial, Sydney (co-presented with Gagandeep Singh and Isha Chaudhary) &mdash; Dec. 2026 [[Website](https://verifiedfrontierai.org)]
 
 **BEAVER: An Efficient Deterministic LLM Verifier** &mdash; NSF PPoSS Weekly Seminar, University of Illinois Urbana-Champaign &mdash; Oct. 2026
 

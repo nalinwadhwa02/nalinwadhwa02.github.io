@@ -6,7 +6,7 @@ title-block-banner: false
 
 ## Preprints
 
-**Scaling Deterministic LLM Verification to Prompt Spaces**
+**Incremental Verification of LLM Distributions**
 
 **Nalin Wadhwa**, Brian Kim, David Shu Cheng, Isha Chaudhary, Avaljot Singh, Gagandeep Singh
 *Under review*
